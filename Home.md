@@ -4,19 +4,19 @@ This is a project submitted for assessment for module CT5025: Object Oriented Pr
 **Final deadline: 13th December 2017**
 
 ## To Do
-- [ ] Create appropriate use case diagram(s)
-- [ ] Adapt use case diagrams to show association/generalisation
-- [ ] Adapt use case diagrams to show includes/extends
-- [ ] Create UML diagrams for all classes
+- [x] Create appropriate use case diagram(s)
+- [x] Adapt use case diagrams to show association/generalisation
+- [x] Adapt use case diagrams to show includes/extends
+- [x] Create UML diagrams for all classes
 - [ ] Adapt class diagrams to show multiplicity
-- [ ] Adapt class diagrams to show association
-- [ ] Create base GUI & other interfaces
-- [ ] Develop logic for noughts & crosses game
-- [ ] Develop subsequent GUI for noughts & crosses game
-- [ ] Develop logic for snakes & ladders game
-- [ ] Develop subsequent GUI for snakes & ladders game
-- [ ] Develop logic for dice game
-- [ ] Develop subsequent GUI for dice game
-- [ ] Develop logic to track wins/losses
-- [ ] Develop suitable unit tests
-- [ ] Run unit tests and track results
+- [x] Adapt class diagrams to show association
+- [x] ~~Create base GUI & other interfaces~~
+- [x] Develop logic for noughts & crosses game
+- [x] ~~Develop subsequent GUI for noughts & crosses game~~
+- [x] Develop logic for snakes & ladders game
+- [ ] ~~Develop subsequent GUI for snakes & ladders game~~
+- [x] Develop logic for dice game
+- [ ]~~ Develop subsequent GUI for dice game~~
+- [x] Develop logic to track wins/losses
+- [x] Develop suitable unit tests
+- [x] Run unit tests and track results
