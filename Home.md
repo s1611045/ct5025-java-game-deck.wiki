@@ -16,7 +16,7 @@ This is a project submitted for assessment for module CT5025: Object Oriented Pr
 - [x] Develop logic for snakes & ladders game
 - [ ] ~~Develop subsequent GUI for snakes & ladders game~~
 - [x] Develop logic for dice game
-- [ ]~~ Develop subsequent GUI for dice game~~
+- [ ] ~~Develop subsequent GUI for dice game~~
 - [x] Develop logic to track wins/losses
 - [x] Develop suitable unit tests
 - [x] Run unit tests and track results
